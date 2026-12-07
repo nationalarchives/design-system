@@ -33,7 +33,7 @@
     "ext": "js css scss njk json html md"
   },
   "dependencies": {
-    "@nationalarchives/frontend": "1.6.3",
+    "@nationalarchives/frontend": "1.7.0",
     "prismjs": "^1.30.0"
   },
   "devDependencies": {
@@ -44,11 +44,11 @@
     "@metalsmith/markdown": "^1.10.0",
     "@metalsmith/permalinks": "^3.0.1",
     "@metalsmith/sass": "^1.6.0",
-    "@nationalarchives/eslint-config": "^0.1.4",
+    "@nationalarchives/eslint-config": "^0.2.0",
     "@nationalarchives/stylelint-config": "^0.1.1",
     "browser-sync": "^3.0.2",
     "concurrently": "^10.0.6",
-    "glob": "^14.0.6",
+    "glob": "^15.0.0",
     "gray-matter": "^4.0.3",
     "js-beautify": "^2.0.3",
     "jstransformer-nunjucks": "^1.2.0",
