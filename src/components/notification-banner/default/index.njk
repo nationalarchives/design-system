@@ -1,0 +1,15 @@
+---
+title: Notification banner
+layout: examples/plain.njk
+themeAccent: green
+addBodyPadding: true
+private: true
+---
+
+{% from "nationalarchives/components/notification-banner/macro.njk" import tnaNotificationBanner %}
+
+{{ tnaNotificationBanner({
+  id: "notification-banner-example",
+  text: "This site will be undergoing maintenance soon.",
+  level: "low"
+}) }}
